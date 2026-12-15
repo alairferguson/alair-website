@@ -102,9 +102,9 @@ export default function HomeClient({ writingPosts, about }: HomeClientProps) {
                                     {" / "}
                                     <a href="https://www.linkedin.com/in/alairferguson/" className={linkHoverClass}>LinkedIn</a>
                                     {" / "}
-                                    <Email />
-                                    {" / "}
                                     <a href="/resume.pdf" className={linkHoverClass}>Resume</a>
+                                    {" / "}
+                                    <Email />
                                 </p>
                             </div>
                         </div>
