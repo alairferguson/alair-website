@@ -98,13 +98,13 @@ export default function HomeClient({ writingPosts, about }: HomeClientProps) {
                                 </div>
 
                                 <p className="text-xl sm:text-base text-[rgba(0,0,0,0.85)] mix-blend-multiply text-left">
-                                    <a href="/resume.pdf" className={linkHoverClass}>Resume</a>
-                                    {" / "}
                                     <a href="https://x.com/alairferguson" className={linkHoverClass}>X</a>
                                     {" / "}
                                     <a href="https://www.linkedin.com/in/alairferguson/" className={linkHoverClass}>LinkedIn</a>
                                     {" / "}
                                     <Email />
+                                    {" / "}
+                                    <a href="/resume.pdf" className={linkHoverClass}>Resume</a>
                                 </p>
                             </div>
                         </div>
